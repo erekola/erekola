@@ -48,7 +48,7 @@ I write about what I build and what happens when agents try to use websites. Som
 
 ## How I work
 
-I'm based in Tampere, Finland. I work in writing and explain the findings so the people maintaining a site can follow the reasoning and test the changes themselves.
+I'm based in Tampere, Finland. I lost my ability to speak in an accident, so there are no calls or meetings and I work only in writing. I explain the findings so the people maintaining a site can follow the reasoning and test the changes themselves.
 
 Send me your website and tell me what you're trying to do. That's enough to start: [info@turva.dev](mailto:info@turva.dev).
 
