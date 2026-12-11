@@ -24,7 +24,7 @@ npx --yes turva-llms-txt-validator example.com
 npx --yes markdown-parity-check --url https://example.com/page
 ```
 
-The first command checks llms.txt structure. The second compares a page's HTML and Markdown responses. For a separate Markdown address, add `--markdown-url https://example.com/page.md` to the second command. Use the command for your own site, since the hosted comparison only accepts turva.dev pages.
+The first command checks llms.txt structure. The second compares a page's HTML and Markdown responses. Use the command for your own site, since the hosted comparison only accepts turva.dev pages.
 
 ## My website is part of the work
 
