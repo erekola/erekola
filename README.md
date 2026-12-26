@@ -4,7 +4,7 @@ I help people make their websites and APIs work with AI agents. I run [turva.dev
 
 ## What I do
 
-Audit, advisory, implementation, MCP server security test, agent operations and MCP server design. Two add-ons go with the audit: the €499 Correction add-on, and Active security testing, priced by quote.
+Audit, advisory, implementation, MCP server security test, agent operations and MCP server design.
 
 ## My website is part of the work
 
