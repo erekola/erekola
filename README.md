@@ -1,8 +1,8 @@
-I help people make their websites and APIs work with AI agents. I run [turva.dev](https://turva.dev), where I test what an agent can access and work out what needs changing when it gets stuck. The open-source tools I build for that work are at [turva-dev](https://github.com/turva-dev).
-
 ## What I do
 
-Audit, advisory, implementation, MCP server security test, agent operations and MCP server design.
+I help people make their websites and APIs work with AI agents. I run [turva.dev](https://turva.dev), where I test what an agent can access and work out what needs changing when it gets stuck. My services are audit, advisory, implementation, MCP server security test, agent operations and MCP server design.
+
+The open-source tools I build are at [turva-dev](https://github.com/turva-dev).
 
 ## My website is part of the work
 
