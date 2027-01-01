@@ -1,14 +1,10 @@
 ## What I do
 
-I help people make their websites and APIs work with AI agents. I run [turva.dev](https://turva.dev), where I test what an agent can access and work out what needs changing when it gets stuck. My services are audit, advisory, implementation, MCP server security test, agent operations and MCP server design.
+I help people make their websites and APIs work with AI agents, at [turva.dev](https://turva.dev). My services are audit, advisory, implementation, MCP server security test, agent operations and MCP server design.
 
-The open-source tools I build are at [turva-dev](https://github.com/turva-dev).
+My open-source tools are at [turva-dev](https://github.com/turva-dev). My own site is the reference build, and its [source](https://github.com/turva-dev/turva-worker) is public.
 
-## My website is part of the work
-
-I use turva.dev as a reference implementation. Its [source code and verification instructions](https://github.com/turva-dev/turva-worker) are public, along with [dated measurements and their limits](https://github.com/turva-dev/turva-worker#scanner-results). Anyone can repeat the public checks.
-
-| Measured on 2026-12-08 | Result |
+| Measured on 2027-01-01 | Result |
 | --- | --- |
 | [isitagentready.com](https://isitagentready.com/) | 100/100, Level 5 |
 | [Internet.nl website test](https://internet.nl/site/turva.dev/) | 98/100 |
@@ -17,8 +13,6 @@ I use turva.dev as a reference implementation. Its [source code and verification
 
 ## How I work
 
-I'm based in Tampere, Finland. I lost my ability to speak in an accident, so there are no calls or meetings and I work only in writing.
+I'm based in Tampere, Finland. I lost my ability to speak in an accident, so I work only in writing.
 
-Send me your website and tell me what you're trying to do. That message opens the conversation: [info@turva.dev](mailto:info@turva.dev).
-
-[Website](https://turva.dev) · [LinkedIn](https://www.linkedin.com/in/erikrekola/)
+Send me your website and tell me what you're trying to do: [info@turva.dev](mailto:info@turva.dev) or [LinkedIn](https://www.linkedin.com/in/erikrekola/).
